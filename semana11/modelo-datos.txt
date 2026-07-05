@@ -1,0 +1,29 @@
+Modelo de Datos - Plataforma Comunitaria
+
+Entidad: Reporte
+
+Campos principales:
+
+- id
+- titulo
+- descripcion
+- tipo_problema (basuras, inseguridad, servicios, etc.)
+- fecha_reporte
+- estado (pendiente, en proceso, resuelto)
+
+Propósito:
+Guardar los reportes o incidencias registradas por la comunidad para hacer seguimiento, priorización y gestión de soluciones.
+
+Entidad: Seguimiento
+
+Campos principales:
+
+- id
+- reporte_id
+- responsable
+- comentario
+- fecha_actualizacion
+- estado
+
+Propósito:
+Registrar las acciones realizadas por el equipo de veeduría sobre cada reporte, permitiendo llevar control del avance y garantizar transparencia en la gestión.
